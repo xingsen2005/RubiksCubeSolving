@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.vite/
+docs/
+screenshots/
+test-results/
+playwright-report/
+blob-report/
+shots/
+scratch.*
+stress.*
+*.log
+.DS_Store
+*.tsbuildinfo
